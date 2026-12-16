@@ -2,7 +2,7 @@
 
 CosmoSiS modules for measuring the evolution of the Weyl potential from the cross-correlation of galaxy clustering with CMB lensing, as used in
 
-> N. Grimm, M. Harscouet & D. Alonso (2026), *Measurement of the Weyl potential from the cross correlation of tomographic galaxy samples and CMB lensing*, arXiv:2612.XXXXX (TBA)
+> N. Grimm, L. Harscouet & D. Alonso (2026), *Measurement of the Weyl potential from the cross correlation of tomographic galaxy samples and CMB lensing*, arXiv:2612.XXXXX (TBA)
 
 The method follows Tutusaus et al. (2024, [arXiv:2312.06434](https://arxiv.org/abs/2312.06434)), which measured the Weyl potential from DES Y3 galaxy clustering and galaxy-galaxy lensing. Their modules ([cosmosis_weyl](https://github.com/itutusaus/cosmosis_weyl)) have been adapted here to galaxy clustering × CMB lensing. This repository adds:
 
