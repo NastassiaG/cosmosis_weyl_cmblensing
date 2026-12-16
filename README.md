@@ -94,8 +94,8 @@ For each lens bin i, the model adds a scale-dependent term A (a k²P(k) template
 
 | Section | Parameters | Meaning |
 |---|---|---|
-| `b_bin_bias` | `bhat1 … bhatn` | b̂ᵢ = bᵢ σ₈(zᵢ) |
-| `J_bin_bias` | `Jhat1 … Jhatn` | Ĵᵢ = Ω_m(zᵢ) σ₈(zᵢ) Σ(zᵢ) |
+| `b_bin_bias` | `bhat1 … bhatn` | b̂ᵢ = bᵢ σ₈(zᵢ) (assuming GR) |
+| `J_bin_bias` | `Jhat1 … Jhatn` | Ĵᵢ = Ω_m(zᵢ) σ₈(zᵢ) (assuming GR) |
 
 The galaxy bias in `bias_lens` is fixed to 1, since it is absorbed into b̂. The cosmological parameters set the background and the shape of P(k) at z*. `Jhat_values.ini` gives the ΛCDM fiducial values for the 8 bins of the paper.
 
