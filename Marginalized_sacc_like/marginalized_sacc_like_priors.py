@@ -15,6 +15,7 @@ See marginalized_sacc_like.py for the flat-prior version.
 This model is used in the analysis in Grimm, Harscouet and Alonso (2026). 
 Modelling is described therein. 
 
+Differences from the original sacc_like.py
 ------------------------------------------
 Data loading, scale cuts and covariance handling (build_data,
 build_covariance, extract_theory_points) are unchanged. Added:

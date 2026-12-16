@@ -30,9 +30,9 @@ already add the same terms analytically, so they would be counted twice.
 The module must come after all C_ell have been computed and rescaled,
 directly before the likelihood:
 
-    effective_pk_GGL -> effective_pk_GC -> project_2d
+    effective_pk_GGL -> project_2d -> effective_pk_GC -> project_2d
         (galaxy_cl, galaxy_cmbkappa_cl)
-    effective_pk_GGL_2 -> effective_pk_GC_2 -> project_2d
+    effective_pk_GGL_2 -> project_2d -> effective_pk_GC_2 -> project_2d
         (galaxy_cl_2, galaxy_cmbkappa_cl_2)
     b_bin_bias_CMBlens -> J_bin_bias_CMBlens
     A_bin_bias_CMBlens -> N_bin_bias_CMBlens   (either order)
