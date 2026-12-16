@@ -26,6 +26,7 @@ The method follows Tutusaus et al. (2024, [arXiv:2312.06434](https://arxiv.org/a
 | `Marginalized_sacc_like/marginalized_sacc_like_priors.py` | CosmoSiS `sacc_like.py`, modified | The same, with Gaussian priors on the nuisance amplitudes read from a file. Used in the paper. |
 | `hmcode2020_emu_interface_changed.py` | HMcode2020Emu, modified | Background redshift grid extended to z = 1100 for CMB lensing; also writes `H(z)`, `zstar` and `chistar` for the Weyl modules. |
 | `example_ini_files/` | new | Example pipeline, values file, cosmology priors and nuisance priors. |
+| `results/` | new | Posterior summary and parameter covariance of the baseline linear analysis of the paper. |
 
 Each file begins with a docstring giving its origin, what changed and where it goes in the pipeline.
 
@@ -101,7 +102,7 @@ The galaxy bias in `bias_lens` is fixed to 1, since it is absorbed into b̂. The
 
 ## Data
 
-This repository contains no data file. The likelihood expects a SACC file with:
+This repository contains no data file at the moment. The likelihood expects a SACC file with:
 
 - data types `cl_gg` (auto-spectra only) and `cl_gk`;
 - lens tracers named `lens_0 … lens_{n-1}`. The nuisance parameters are numbered from 1, so `lens_0` corresponds to `Agg1`.
@@ -109,6 +110,21 @@ This repository contains no data file. The likelihood expects a SACC file with:
 - bandpower windows, which are used for the theory and for the nuisance templates.
 
 The number of bins is read from the file. The scale cuts in the example ini file correspond to k_max = 0.3 Mpc⁻¹ (Table I of the paper).
+
+## Results
+
+`results/` contains the posteriors of the baseline linear analysis of Grimm, Harscouet & Alonso (2026), which uses the Planck PR4 GMV CMB-lensing map. "Linear" means using linear scale only, (k_max = 0.15/Mpc) and no A terms: the `*_2` modules are left out and `marginalize_A = F`.
+
+- `parameters_results.txt`: posterior mean, standard deviation and 16th, 50th and 84th percentiles of the sampled parameters (Ω_m, h, Ω_b, n_s, A_s, Ĵ₁…Ĵ₈, b̂₁…b̂₈) and of the derived σ₈.
+- `covariance_matrix.txt`: the 22 × 22 posterior covariance of the same parameters.
+
+Parameters are named `section--name`, as in CosmoSiS output. Both files are tab-separated, with a one-line `#` header, and can be read with pandas:
+
+```python
+import pandas as pd
+params = pd.read_csv("results/parameters_results.txt", sep="\t", comment="#", index_col=0)
+cov = pd.read_csv("results/covariance_matrix.txt", sep="\t", comment="#", index_col=0)
+```
 
 ## Citation
 
