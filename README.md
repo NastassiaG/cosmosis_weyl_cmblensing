@@ -2,7 +2,7 @@
 
 CosmoSiS modules for measuring the evolution of the Weyl potential from the cross-correlation of galaxy clustering with CMB lensing, as used in
 
-> N. Grimm, M. Harscouet & D. Alonso (2026), *[title]*, arXiv:XXXX.XXXXX
+> N. Grimm, M. Harscouet & D. Alonso (2026), *Measurement of the Weyl potential from the cross correlation of tomographic galaxy samples and CMB lensing*, arXiv:2612.XXXXX (TBA)
 
 The method follows Tutusaus et al. (2024, [arXiv:2312.06434](https://arxiv.org/abs/2312.06434)), which measured the Weyl potential from DES Y3 galaxy clustering and galaxy-galaxy lensing. Their modules ([cosmosis_weyl](https://github.com/itutusaus/cosmosis_weyl)) have been adapted here to galaxy clustering × CMB lensing. This repository adds:
 
@@ -31,7 +31,7 @@ Each file begins with a docstring giving its origin, what changed and where it g
 
 ## Requirements
 
-- [CosmoSiS](https://cosmosis.readthedocs.io) and the [CosmoSiS standard library](https://github.com/joezuntz/cosmosis-standard-library) (tested with version X.Y)
+- [CosmoSiS](https://cosmosis.readthedocs.io) and the [CosmoSiS standard library](https://github.com/joezuntz/cosmosis-standard-library) (tested with version 3.25.2)
 - [HMcode2020Emu](https://github.com/MariaTsedrik/HMcode2020Emu)
 - [sacc](https://github.com/LSSTDESC/sacc)
 - optionally [nautilus](https://nautilus-sampler.readthedocs.io) for sampling
@@ -114,12 +114,10 @@ The number of bins is read from the file. The scale cuts in the example ini file
 
 If you use this code, please cite:
 
-- Grimm, Harscouet & Alonso (2026), arXiv:XXXX.XXXXX
+- Grimm, Harscouet & Alonso (2026), arXiv:2612.XXXXX (TBA)
 - Tutusaus et al. (2024), [arXiv:2312.06434](https://arxiv.org/abs/2312.06434)
 - CosmoSiS: Zuntz et al. (2015), [arXiv:1409.3409](https://arxiv.org/abs/1409.3409), and the references for the modules you use, listed in the [CosmoSiS documentation](https://cosmosis.readthedocs.io)
 - HMcode2020Emu: see the reference in its [repository](https://github.com/MariaTsedrik/HMcode2020Emu)
-
-A citable version of this code is archived on Zenodo: [DOI].
 
 ## License
 
